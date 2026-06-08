@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>حبيبة عصام | مصممة جرافيك | Habiba Essam — Graphic Designer</title>
+  <meta name="description" content="بورتفوليو حبيبة عصام — مصممة جرافيك متخصصة في تصميم الهوية البصرية، السوشيال ميديا، والمحتوى الرقمي. Portfolio of Habiba Essam — Graphic Designer specializing in branding, social media, and digital content." />
+  <meta name="keywords" content="graphic designer, مصممة جرافيك, habiba essam, حبيبة عصام, branding, infographic, social media design" />
+  <meta property="og:title" content="حبيبة عصام | Graphic Designer Portfolio" />
+  <meta property="og:description" content="مصممة جرافيك شغوفة بالإبداع البصري والهوية التجارية" />
+  <meta property="og:type" content="website" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Outfit:wght@300;400;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== CURSOR ===== -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-trail" id="cursorTrail"></div>
+
+  <!-- ===== PARTICLES ===== -->
+  <canvas id="particleCanvas"></canvas>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">
+      <span class="logo-ar">حبيبة</span>
+      <span class="logo-sep">✦</span>
+      <span class="logo-en">Habiba</span>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#hero" class="nav-link" data-ar="الرئيسية" data-en="Home">الرئيسية</a></li>
+      <li><a href="#about" class="nav-link" data-ar="عني" data-en="About">عني</a></li>
+      <li><a href="#portfolio" class="nav-link" data-ar="أعمالي" data-en="Portfolio">أعمالي</a></li>
+      <li><a href="#skills" class="nav-link" data-ar="مهاراتي" data-en="Skills">مهاراتي</a></li>
+      <li><a href="#contact" class="nav-link" data-ar="تواصل" data-en="Contact">تواصل</a></li>
+    </ul>
+    <div class="nav-controls">
+      <!-- Language Toggle -->
+      <button class="lang-toggle" id="langToggle" aria-label="Toggle Language">
+        <span class="lang-ar">AR</span>
+        <span class="lang-divider">|</span>
+        <span class="lang-en">EN</span>
+      </button>
+      <!-- Theme Toggle -->
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle Theme">
+        <span class="theme-icon-dark">🌙</span>
+        <span class="theme-icon-light">☀️</span>
+      </button>
+      <!-- Hamburger -->
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        <span data-ar="متاحة للعمل الحر" data-en="Available for Freelance">متاحة للعمل الحر</span>
+      </div>
+      <h1 class="hero-name">
+        <span class="name-greeting" data-ar="مرحباً، أنا" data-en="Hi, I'm">مرحباً، أنا</span>
+        <span class="name-main">حبيبة عصام</span>
+        <span class="name-main-en">Habiba Essam</span>
+      </h1>
+      <div class="hero-title-wrap">
+        <span class="hero-title-label" data-ar="مصممة" data-en="Graphic">مصممة</span>
+        <div class="hero-title-rotating" id="rotatingText">
+          <span class="rotating-item active" data-ar="جرافيك" data-en="Designer">جرافيك</span>
+          <span class="rotating-item" data-ar="هوية بصرية" data-en="Branding">هوية بصرية</span>
+          <span class="rotating-item" data-ar="سوشيال ميديا" data-en="Social Media">سوشيال ميديا</span>
+          <span class="rotating-item" data-ar="إنفوجرافيك" data-en="Infographic">إنفوجرافيك</span>
+        </div>
+      </div>
+      <p class="hero-desc" data-ar="أحوّل الأفكار إلى تصاميم بصرية جذابة وذات معنى، تُعبّر عن رسالتك وتترك أثراً لا يُنسى." data-en="I transform ideas into compelling visual designs that communicate your message and leave a lasting impression.">
+        أحوّل الأفكار إلى تصاميم بصرية جذابة وذات معنى، تُعبّر عن رسالتك وتترك أثراً لا يُنسى.
+      </p>
+      <div class="hero-cta">
+        <a href="#portfolio" class="btn btn-primary">
+          <span data-ar="شاهد أعمالي" data-en="View My Work">شاهد أعمالي</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#contact" class="btn btn-outline">
+          <span data-ar="تواصل معي" data-en="Get In Touch">تواصل معي</span>
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-num">18+</span>
+          <span class="stat-label" data-ar="مشروع" data-en="Projects">مشروع</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num">100%</span>
+          <span class="stat-label" data-ar="شغف وإبداع" data-en="Passion">شغف وإبداع</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num">∞</span>
+          <span class="stat-label" data-ar="إمكانيات" data-en="Potential">إمكانيات</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-avatar-frame">
+        <div class="avatar-glow"></div>
+        <div class="avatar-ring ring-1"></div>
+        <div class="avatar-ring ring-2"></div>
+        <div class="avatar-initials">
+          <span>H</span>
+          <span>E</span>
+        </div>
+        <div class="floating-badge badge-top">
+          <span>✦</span>
+          <span data-ar="تصميم إبداعي" data-en="Creative Design">تصميم إبداعي</span>
+        </div>
+        <div class="floating-badge badge-bottom">
+          <span>🎨</span>
+          <span data-ar="مصممة جرافيك" data-en="Graphic Designer">مصممة جرافيك</span>
+        </div>
+      </div>
+      <div class="design-tools">
+        <div class="tool-pill tool-1">Adobe Illustrator</div>
+        <div class="tool-pill tool-2">Photoshop</div>
+        <div class="tool-pill tool-3">Canva</div>
+        <div class="tool-pill tool-4">InDesign</div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-line"></div>
+      <span data-ar="اسكرول" data-en="Scroll">اسكرول</span>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section class="about" id="about">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag" data-ar="من أنا" data-en="About Me">من أنا</span>
+        <h2 class="section-title" data-ar="قصتي مع التصميم" data-en="My Design Story">قصتي مع التصميم</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <div class="about-card glass-card">
+            <div class="about-icon">🎨</div>
+            <p class="about-bio" data-ar="أنا حبيبة عصام، مصممة جرافيك شغوفة في بداية رحلتي الإبداعية. أمتلك اهتماماً قوياً بالتصميم البصري، بناء الهويات التجارية، وإنشاء المحتوى الرقمي. أستمتع بتحويل الأفكار إلى تصاميم جذابة وذات مغزى تُوصل الرسائل بوضوح وتترك انطباعاً دائماً." data-en="I'm Habiba Essam, a passionate Graphic Designer at the beginning of my creative journey. I have a strong interest in visual design, branding, and digital content creation. I enjoy turning ideas into attractive and meaningful designs that communicate messages clearly and leave a lasting impression.">
+              أنا حبيبة عصام، مصممة جرافيك شغوفة في بداية رحلتي الإبداعية. أمتلك اهتماماً قوياً بالتصميم البصري، بناء الهويات التجارية، وإنشاء المحتوى الرقمي. أستمتع بتحويل الأفكار إلى تصاميم جذابة وذات مغزى تُوصل الرسائل بوضوح وتترك انطباعاً دائماً.
+            </p>
+          </div>
+          <div class="about-quote glass-card">
+            <div class="quote-mark">"</div>
+            <p data-ar="التصميم الجيد ليس فقط عن الجماليات، بل عن حل المشكلات وخلق تجربة لا تُنسى للجمهور." data-en="Great design is not only about aesthetics but about solving problems and creating a memorable experience for the audience.">
+              التصميم الجيد ليس فقط عن الجماليات، بل عن حل المشكلات وخلق تجربة لا تُنسى للجمهور.
+            </p>
+            <span class="quote-author">— حبيبة عصام</span>
+          </div>
+        </div>
+        <div class="about-services">
+          <h3 class="services-title" data-ar="ما أقدمه" data-en="What I Offer">ما أقدمه</h3>
+          <div class="services-grid">
+            <div class="service-card glass-card">
+              <div class="service-icon">🏷️</div>
+              <h4 data-ar="الهوية البصرية" data-en="Brand Identity">الهوية البصرية</h4>
+              <p data-ar="تصميم شعارات وهوية تجارية متكاملة" data-en="Logo design and complete brand identity">تصميم شعارات وهوية تجارية متكاملة</p>
+            </div>
+            <div class="service-card glass-card">
+              <div class="service-icon">📱</div>
+              <h4 data-ar="سوشيال ميديا" data-en="Social Media">سوشيال ميديا</h4>
+              <p data-ar="محتوى بصري جذاب لمنصات التواصل" data-en="Visual content for social platforms">محتوى بصري جذاب لمنصات التواصل</p>
+            </div>
+            <div class="service-card glass-card">
+              <div class="service-icon">📊</div>
+              <h4 data-ar="إنفوجرافيك" data-en="Infographic">إنفوجرافيك</h4>
+              <p data-ar="تحويل البيانات إلى رسوم بيانية مبتكرة" data-en="Transform data into innovative visuals">تحويل البيانات إلى رسوم بيانية مبتكرة</p>
+            </div>
+            <div class="service-card glass-card">
+              <div class="service-icon">📄</div>
+              <h4 data-ar="مواد تسويقية" data-en="Marketing Materials">مواد تسويقية</h4>
+              <p data-ar="فلايرات، بروشورات، وبوسترات احترافية" data-en="Flyers, brochures, and professional posters">فلايرات، بروشورات، وبوسترات احترافية</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PORTFOLIO ===== -->
+  <section class="portfolio" id="portfolio">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag" data-ar="معرض الأعمال" data-en="My Work">معرض الأعمال</span>
+        <h2 class="section-title" data-ar="أحدث تصاميمي" data-en="Latest Designs">أحدث تصاميمي</h2>
+      </div>
+
+      <!-- Filter -->
+      <div class="portfolio-filter" id="portfolioFilter">
+        <button class="filter-btn active" data-filter="all" data-ar="الكل" data-en="All">الكل</button>
+        <button class="filter-btn" data-filter="infographic" data-ar="إنفوجرافيك" data-en="Infographic">إنفوجرافيك</button>
+        <button class="filter-btn" data-filter="branding" data-ar="هوية" data-en="Branding">هوية</button>
+        <button class="filter-btn" data-filter="social" data-ar="سوشيال ميديا" data-en="Social Media">سوشيال ميديا</button>
+      </div>
+
+      <!-- Grid -->
+      <div class="portfolio-grid" id="portfolioGrid">
+        <div class="portfolio-item" data-category="infographic">
+          <div class="portfolio-img-wrap">
+            <img src="photo/photo_2026-06-08_16-15-00.jpg" alt="إنفوجرافيك ذوو الاحتياجات الخاصة" loading="lazy" />
+            <div class="portfolio-overlay">
+              <div class="overlay-content">
+                <h3 data-ar="ذوو الاحتياجات الخاصة" data-en="Special Needs Infographic">ذوو الاحتياجات الخاصة</h3>
+                <span class="overlay-tag" data-ar="إنفوجرافيك" data-en="Infographic">إنفوجرافيك</span>
+                <button class="overlay-zoom" data-img="photo/photo_2026-06-08_16-15-00.jpg" data-title-ar="ذوو الاحتياجات الخاصة" data-title-en="Special Needs Infographic">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-category="infographic">
+          <div class="portfolio-img-wrap">
+            <img src="photo/photo_2026-06-08_16-15-13.jpg" alt="تقنيات ذوي الاحتياجات الخاصة" loading="lazy" />
+            <div class="portfolio-overlay">
+              <div class="overlay-content">
+                <h3 data-ar="التقنيات المساعدة" data-en="Assistive Technologies">التقنيات المساعدة</h3>
+                <span class="overlay-tag" data-ar="إنفوجرافيك" data-en="Infographic">إنفوجرافيك</span>
+                <button class="overlay-zoom" data-img="photo/photo_2026-06-08_16-15-13.jpg" data-title-ar="التقنيات المساعدة" data-title-en="Assistive Technologies">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-category="infographic">
+          <div class="portfolio-img-wrap">
+            <img src="photo/photo_2026-06-08_16-15-15.jpg" alt="تصميم إنفوجرافيك" loading="lazy" />
+            <div class="portfolio-overlay">
+              <div class="overlay-content">
+                <h3 data-ar="الشمول الاجتماعي" data-en="Social Inclusion">الشمول الاجتماعي</h3>
+                <span class="overlay-tag" data-ar="إنفوجرافيك" data-en="Infographic">إنفوجرافيك</span>
+                <button class="overlay-zoom" data-img="photo/photo_2026-06-08_16-15-15.jpg" data-title-ar="الشمول الاجتماعي" data-title-en="Social Inclusion">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-category="infographic">
+          <div class="portfolio-img-wrap">
+            <img src="photo/photo_2026-06-08_16-15-16.jpg" alt="تصميم إنفوجرافيك" loading="lazy" />
+            <div class="portfolio-overlay">
+              <div class="overlay-content">
+                <h3 data-ar="تصميم إبداعي" data-en="Creative Design">تصميم إبداعي</h3>
+                <span class="overlay-tag" data-ar="إنفوجرافيك" data-en="Infographic">إنفوجرافيك</span>
+                <button class="overlay-zoom" data-img="photo/photo_2026-06-08_16-15-16.jpg" data-title-ar="تصميم إبداعي" data-title-en="Creative Design">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-category="social">
+          <div class="portfolio-img-wrap">
+            <img src="photo/photo_2026-06-08_16-15-22.jpg" alt="تصميم سوشيال ميديا" loading="lazy" />
+            <div class="portfolio-overlay">
+              <div class="overlay-content">
+                <h3 data-ar="تصميم سوشيال ميديا" data-en="Social Media Design">تصميم سوشيال ميديا</h3>
+                <span class="overlay-tag" data-ar="سوشيال ميديا" data-en="Social Media">سوشيال ميديا</span>
+                <button class="overlay-zoom" data-img="photo/photo_2026-06-08_16-15-22.jpg" data-title-ar="تصميم سوشيال ميديا" data-title-en="Social Media Design">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-category="social">
+          <div class="portfolio-img-wrap">
+            <img src="photo/photo_2026-06-08_16-15-24.jpg" alt="تصميم سوشيال ميديا" loading="lazy" />
+            <div class="portfolio-overlay">
+              <div class="overlay-content">
+                <h3 data-ar="محتوى رقمي" data-en="Digital Content">محتوى رقمي</h3>
+                <span class="overlay-tag" data-ar="سوشيال ميديا" data-en="Social Media">سوشيال ميديا</span>
+                <button class="overlay-zoom" data-img="photo/photo_2026-06-08_16-15-24.jpg" data-title-ar="محتوى رقمي" data-title-en="Digital Content">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-category="infographic">
+          <div class="portfolio-img-wrap">
+            <img src="photo/photo_2026-06-08_16-15-26.jpg" alt="بروشور تصميم" loading="lazy" />
+            <div class="portfolio-overlay">
+              <div class="overlay-content">
+                <h3 data-ar="بروشور احترافي" data-en="Professional Brochure">بروشور احترافي</h3>
+                <span class="overlay-tag" data-ar="إنفوجرافيك" data-en="Infographic">إنفوجرافيك</span>
+                <button class="overlay-zoom" data-img="photo/photo_2026-06-08_16-15-26.jpg" data-title-ar="بروشور احترافي" data-title-en="Professional Brochure">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-category="branding">
+          <div class="portfolio-img-wrap">
+            <img src="photo/photo_2026-06-08_16-15-27.jpg" alt="تصميم هوية" loading="lazy" />
+            <div class="portfolio-overlay">
+              <div class="overlay-content">
+                <h3 data-ar="هوية بصرية" data-en="Visual Identity">هوية بصرية</h3>
+                <span class="overlay-tag" data-ar="هوية" data-en="Branding">هوية</span>
+                <button class="overlay-zoom" data-img="photo/photo_2026-06-08_16-15-27.jpg" data-title-ar="هوية بصرية" data-title-en="Visual Identity">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-category="infographic">
+          <div class="portfolio-img-wrap">
+            <img src="photo/photo_2026-06-08_16-15-28.jpg" alt="تصميم إنفوجرافيك" loading="lazy" />
+            <div class="portfolio-overlay">
+              <div class="overlay-content">
+                <h3 data-ar="رسم بياني" data-en="Data Visualization">رسم بياني</h3>
+                <span class="overlay-tag" data-ar="إنفوجرافيك" data-en="Infographic">إنفوجرافيك</span>
+                <button class="overlay-zoom" data-img="photo/photo_2026-06-08_16-15-28.jpg" data-title-ar="رسم بياني" data-title-en="Data Visualization">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-category="social">
+          <div class="portfolio-img-wrap">
+            <img src="photo/photo_2026-06-08_16-15-29.jpg" alt="تصميم بوست" loading="lazy" />
+            <div class="portfolio-overlay">
+              <div class="overlay-content">
+                <h3 data-ar="بوست سوشيال" data-en="Social Post">بوست سوشيال</h3>
+                <span class="overlay-tag" data-ar="سوشيال ميديا" data-en="Social Media">سوشيال ميديا</span>
+                <button class="overlay-zoom" data-img="photo/photo_2026-06-08_16-15-29.jpg" data-title-ar="بوست سوشيال" data-title-en="Social Post">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-category="infographic">
+          <div class="portfolio-img-wrap">
+            <img src="photo/photo_2026-06-08_16-15-30.jpg" alt="تصميم إنفوجرافيك" loading="lazy" />
+            <div class="portfolio-overlay">
+              <div class="overlay-content">
+                <h3 data-ar="إنفوجرافيك تفصيلي" data-en="Detailed Infographic">إنفوجرافيك تفصيلي</h3>
+                <span class="overlay-tag" data-ar="إنفوجرافيك" data-en="Infographic">إنفوجرافيك</span>
+                <button class="overlay-zoom" data-img="photo/photo_2026-06-08_16-15-30.jpg" data-title-ar="إنفوجرافيك تفصيلي" data-title-en="Detailed Infographic">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-category="branding">
+          <div class="portfolio-img-wrap">
+            <img src="photo/photo_2026-06-08_16-15-32.jpg" alt="تصميم هوية" loading="lazy" />
+            <div class="portfolio-overlay">
+              <div class="overlay-content">
+                <h3 data-ar="تصميم مبتكر" data-en="Innovative Design">تصميم مبتكر</h3>
+                <span class="overlay-tag" data-ar="هوية" data-en="Branding">هوية</span>
+                <button class="overlay-zoom" data-img="photo/photo_2026-06-08_16-15-32.jpg" data-title-ar="تصميم مبتكر" data-title-en="Innovative Design">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-category="social">
+          <div class="portfolio-img-wrap">
+            <img src="photo/photo_2026-06-08_16-15-33.jpg" alt="تصميم محتوى" loading="lazy" />
+            <div class="portfolio-overlay">
+              <div class="overlay-content">
+                <h3 data-ar="تصميم محتوى" data-en="Content Design">تصميم محتوى</h3>
+                <span class="overlay-tag" data-ar="سوشيال ميديا" data-en="Social Media">سوشيال ميديا</span>
+                <button class="overlay-zoom" data-img="photo/photo_2026-06-08_16-15-33.jpg" data-title-ar="تصميم محتوى" data-title-en="Content Design">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-category="branding">
+          <div class="portfolio-img-wrap">
+            <img src="photo/photo_2026-06-08_16-15-35.jpg" alt="تصميم هوية" loading="lazy" />
+            <div class="portfolio-overlay">
+              <div class="overlay-content">
+                <h3 data-ar="عمل إبداعي" data-en="Creative Work">عمل إبداعي</h3>
+                <span class="overlay-tag" data-ar="هوية" data-en="Branding">هوية</span>
+                <button class="overlay-zoom" data-img="photo/photo_2026-06-08_16-15-35.jpg" data-title-ar="عمل إبداعي" data-title-en="Creative Work">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-category="social">
+          <div class="portfolio-img-wrap">
+            <img src="photo/photo_2026-06-08_16-15-36.jpg" alt="تصميم بوست" loading="lazy" />
+            <div class="portfolio-overlay">
+              <div class="overlay-content">
+                <h3 data-ar="تصميم رقمي" data-en="Digital Design">تصميم رقمي</h3>
+                <span class="overlay-tag" data-ar="سوشيال ميديا" data-en="Social Media">سوشيال ميديا</span>
+                <button class="overlay-zoom" data-img="photo/photo_2026-06-08_16-15-36.jpg" data-title-ar="تصميم رقمي" data-title-en="Digital Design">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-category="infographic">
+          <div class="portfolio-img-wrap">
+            <img src="photo/photo_2026-06-08_16-15-38.jpg" alt="تصميم إنفوجرافيك" loading="lazy" />
+            <div class="portfolio-overlay">
+              <div class="overlay-content">
+                <h3 data-ar="إنفوجرافيك ملوّن" data-en="Colorful Infographic">إنفوجرافيك ملوّن</h3>
+                <span class="overlay-tag" data-ar="إنفوجرافيك" data-en="Infographic">إنفوجرافيك</span>
+                <button class="overlay-zoom" data-img="photo/photo_2026-06-08_16-15-38.jpg" data-title-ar="إنفوجرافيك ملوّن" data-title-en="Colorful Infographic">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-category="branding">
+          <div class="portfolio-img-wrap">
+            <img src="photo/photo_2026-06-08_16-15-41.jpg" alt="تصميم هوية" loading="lazy" />
+            <div class="portfolio-overlay">
+              <div class="overlay-content">
+                <h3 data-ar="تصميم احترافي" data-en="Professional Design">تصميم احترافي</h3>
+                <span class="overlay-tag" data-ar="هوية" data-en="Branding">هوية</span>
+                <button class="overlay-zoom" data-img="photo/photo_2026-06-08_16-15-41.jpg" data-title-ar="تصميم احترافي" data-title-en="Professional Design">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="portfolio-item" data-category="social">
+          <div class="portfolio-img-wrap">
+            <img src="photo/photo_2026-06-08_16-15-43.jpg" alt="تصميم سوشيال" loading="lazy" />
+            <div class="portfolio-overlay">
+              <div class="overlay-content">
+                <h3 data-ar="تصميم إبداعي" data-en="Creative Post">تصميم إبداعي</h3>
+                <span class="overlay-tag" data-ar="سوشيال ميديا" data-en="Social Media">سوشيال ميديا</span>
+                <button class="overlay-zoom" data-img="photo/photo_2026-06-08_16-15-43.jpg" data-title-ar="تصميم إبداعي" data-title-en="Creative Post">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+      <button class="lightbox-close" id="lightboxClose">✕</button>
+      <button class="lightbox-prev" id="lightboxPrev">‹</button>
+      <button class="lightbox-next" id="lightboxNext">›</button>
+      <div class="lightbox-content">
+        <img src="" alt="" id="lightboxImg" />
+        <p class="lightbox-title" id="lightboxTitle"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section class="skills" id="skills">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag" data-ar="خبراتي" data-en="My Skills">خبراتي</span>
+        <h2 class="section-title" data-ar="مهاراتي وأدواتي" data-en="Skills & Tools">مهاراتي وأدواتي</h2>
+      </div>
+      <div class="skills-layout">
+        <div class="skills-bars">
+          <div class="skill-item">
+            <div class="skill-info">
+              <span data-ar="نظرية الألوان والتايبوغرافي" data-en="Color Theory & Typography">نظرية الألوان والتايبوغرافي</span>
+              <span class="skill-percent">90%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="90"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info">
+              <span data-ar="Canva" data-en="Canva">Canva</span>
+              <span class="skill-percent">88%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="88"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info">
+              <span data-ar="Adobe Photoshop" data-en="Adobe Photoshop">Adobe Photoshop</span>
+              <span class="skill-percent">75%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="75"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info">
+              <span data-ar="Adobe Illustrator" data-en="Adobe Illustrator">Adobe Illustrator</span>
+              <span class="skill-percent">70%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="70"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info">
+              <span data-ar="تصميم الإنفوجرافيك" data-en="Infographic Design">تصميم الإنفوجرافيك</span>
+              <span class="skill-percent">85%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="85"></div></div>
+          </div>
+          <div class="skill-item">
+            <div class="skill-info">
+              <span data-ar="تصميم السوشيال ميديا" data-en="Social Media Design">تصميم السوشيال ميديا</span>
+              <span class="skill-percent">82%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-fill" data-width="82"></div></div>
+          </div>
+        </div>
+
+        <div class="skills-tags">
+          <h3 class="skills-tags-title" data-ar="اهتماماتي" data-en="My Interests">اهتماماتي</h3>
+          <div class="tags-cloud">
+            <span class="tag">Visual Storytelling</span>
+            <span class="tag">الهوية البصرية</span>
+            <span class="tag">Typography</span>
+            <span class="tag">تصميم الشعارات</span>
+            <span class="tag">Color Theory</span>
+            <span class="tag">إنفوجرافيك</span>
+            <span class="tag">Brand Identity</span>
+            <span class="tag">سوشيال ميديا</span>
+            <span class="tag">Digital Marketing</span>
+            <span class="tag">المحتوى الرقمي</span>
+            <span class="tag">Print Design</span>
+            <span class="tag">مواد تسويقية</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section class="contact" id="contact">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag" data-ar="تواصل معي" data-en="Get In Touch">تواصل معي</span>
+        <h2 class="section-title" data-ar="هل لديك مشروع؟" data-en="Have a Project?">هل لديك مشروع؟</h2>
+        <p class="section-subtitle" data-ar="أنا دائماً مستعدة لتعلم أساليب جديدة وقبول تحديات جديدة وتحويل الأفكار الإبداعية إلى حلول بصرية مؤثرة." data-en="I'm always eager to learn new techniques, take on new challenges, and transform creative ideas into impactful visual solutions.">
+          أنا دائماً مستعدة لتعلم أساليب جديدة وقبول تحديات جديدة وتحويل الأفكار الإبداعية إلى حلول بصرية مؤثرة.
+        </p>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info">
+          <a href="mailto:essamhabiba894@gmail.com" class="contact-card glass-card" id="contact-email">
+            <div class="contact-icon">✉️</div>
+            <div class="contact-details">
+              <span class="contact-label" data-ar="البريد الإلكتروني" data-en="Email">البريد الإلكتروني</span>
+              <span class="contact-value">essamhabiba894@gmail.com</span>
+            </div>
+            <svg class="contact-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+
+          <a href="tel:+201157108405" class="contact-card glass-card" id="contact-phone">
+            <div class="contact-icon">📞</div>
+            <div class="contact-details">
+              <span class="contact-label" data-ar="الهاتف" data-en="Phone">الهاتف</span>
+              <span class="contact-value">01157108405</span>
+            </div>
+            <svg class="contact-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+
+          <a href="https://www.linkedin.com/in/habiba-essam-962b27395" target="_blank" rel="noopener" class="contact-card glass-card" id="contact-linkedin">
+            <div class="contact-icon">💼</div>
+            <div class="contact-details">
+              <span class="contact-label">LinkedIn</span>
+              <span class="contact-value">Habiba Essam</span>
+            </div>
+            <svg class="contact-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+
+        <form class="contact-form glass-card" id="contactForm">
+          <h3 class="form-title" data-ar="أرسل رسالة" data-en="Send a Message">أرسل رسالة</h3>
+          <div class="form-group">
+            <label for="name" data-ar="الاسم" data-en="Name">الاسم</label>
+            <input type="text" id="name" name="name" placeholder="اسمك / Your Name" required />
+          </div>
+          <div class="form-group">
+            <label for="email" data-ar="البريد الإلكتروني" data-en="Email">البريد الإلكتروني</label>
+            <input type="email" id="email" name="email" placeholder="email@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="message" data-ar="رسالتك" data-en="Your Message">رسالتك</label>
+            <textarea id="message" name="message" rows="4" placeholder="أخبريني عن مشروعك... / Tell me about your project..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+            <span data-ar="إرسال الرسالة" data-en="Send Message">إرسال الرسالة</span>
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+          </button>
+          <div class="form-success" id="formSuccess">
+            <span>✅</span>
+            <span data-ar="تم الإرسال بنجاح! سأتواصل معك قريباً." data-en="Message sent! I'll get back to you soon.">تم الإرسال بنجاح! سأتواصل معك قريباً.</span>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <span class="logo-ar">حبيبة عصام</span>
+        <span class="logo-sep">✦</span>
+        <span class="logo-en">Habiba Essam</span>
+      </div>
+      <p class="footer-tagline" data-ar="مصممة جرافيك شغوفة بالإبداع البصري" data-en="Graphic Designer passionate about visual creativity">مصممة جرافيك شغوفة بالإبداع البصري</p>
+      <div class="footer-links">
+        <a href="mailto:essamhabiba894@gmail.com">essamhabiba894@gmail.com</a>
+        <a href="https://www.linkedin.com/in/habiba-essam-962b27395" target="_blank">LinkedIn</a>
+        <a href="tel:+201157108405">01157108405</a>
+      </div>
+      <p class="footer-copy">© 2025 Habiba Essam — All Rights Reserved</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
